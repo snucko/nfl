@@ -15,11 +15,11 @@
         {
           "language": "en-US",
           "rel": [
-            "live",
+            "summary",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/nfl/game?gameId=401873124",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
           "text": "Gamecast",
           "shortText": "Gamecast",
           "isExternal": false,
@@ -41,6 +41,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873124",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "pbp",
             "desktop",
             "event"
@@ -48,6 +60,19 @@
           "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
           "text": "Play-by-Play",
           "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/recap?gameId=401873124",
+          "text": "Recap",
+          "shortText": "Recap",
           "isExternal": false,
           "isPremium": false
         }
@@ -61,51 +86,51 @@
         "number": 15
       },
       "status": {
-        "clock": 699.0,
-        "displayClock": "11:39",
+        "clock": 0.0,
+        "displayClock": "0:00",
         "period": 4,
         "type": {
-          "id": "2",
-          "name": "STATUS_IN_PROGRESS",
-          "state": "in",
-          "completed": false,
-          "description": "In Progress",
-          "detail": "11:39 - 4th Quarter",
-          "shortDetail": "11:39 - 4th"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
         {
           "status": {
-            "clock": 699.0,
-            "displayClock": "11:39",
+            "clock": 0.0,
+            "displayClock": "0:00",
             "period": 4,
             "type": {
-              "id": "2",
-              "name": "STATUS_IN_PROGRESS",
-              "state": "in",
-              "completed": false,
-              "description": "In Progress",
-              "detail": "11:39 - 4th Quarter",
-              "shortDetail": "11:39 - 4th"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
           "competitors": [
             {
               "homeAway": "home",
-              "score": "7",
+              "score": "21",
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Any",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "2-11"
+                  "summary": "2-12"
                 },
                 {
                   "name": "Home",
                   "type": "home",
-                  "summary": "0-6"
+                  "summary": "0-7"
                 },
                 {
                   "name": "Road",
@@ -121,13 +146,13 @@
             },
             {
               "homeAway": "away",
-              "score": "28",
+              "score": "31",
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Any",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "12-1"
+                  "summary": "13-1"
                 },
                 {
                   "name": "Home",
@@ -137,7 +162,7 @@
                 {
                   "name": "Road",
                   "type": "road",
-                  "summary": "4-1"
+                  "summary": "5-1"
                 }
               ],
               "team": {
@@ -1907,5 +1932,5 @@
     }
   ],
   "isPreviousWeek": false,
-  "lastUpdated": "2026-12-18T03:53:30.448034Z"
+  "lastUpdated": "2026-12-18T11:57:40.613480Z"
 }
