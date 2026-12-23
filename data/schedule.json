@@ -2263,18 +2263,6 @@
         {
           "language": "en-US",
           "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/nfl/video?gameId=401873138",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
             "pbp",
             "desktop",
             "event"
@@ -2566,6 +2554,6 @@
       ]
     }
   ],
-  "isPreviousWeek": false,
-  "lastUpdated": "2026-12-23T04:44:33.627061Z"
+  "isPreviousWeek": true,
+  "lastUpdated": "2026-12-23T13:04:10.487290Z"
 }
