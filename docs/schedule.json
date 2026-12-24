@@ -509,6 +509,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873133",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "pbp",
             "desktop",
             "event"
@@ -1297,18 +1309,6 @@
           "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873127",
           "text": "Box Score",
           "shortText": "Box Score",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/nfl/video?gameId=401873127",
-          "text": "Highlights",
-          "shortText": "Highlights",
           "isExternal": false,
           "isPremium": false
         },
@@ -2555,5 +2555,5 @@
     }
   ],
   "isPreviousWeek": true,
-  "lastUpdated": "2026-12-23T22:32:32.732542Z"
+  "lastUpdated": "2026-12-24T04:50:36.709417Z"
 }
