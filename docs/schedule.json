@@ -15,13 +15,39 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
+          "href": "https://www.espn.com/nfl/game?gameId=401873155",
           "text": "Gamecast",
           "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873155",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
           "isExternal": false,
           "isPremium": false
         }
@@ -35,33 +61,33 @@
         "number": 16
       },
       "status": {
-        "clock": 0.0,
-        "displayClock": "0:00",
-        "period": 0,
+        "clock": 616.0,
+        "displayClock": "10:16",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Mon, December 28th at 8:15 PM EST",
-          "shortDetail": "12/28 - 8:15 PM EST"
+          "description": "In Progress",
+          "detail": "10:16 - 1st Quarter",
+          "shortDetail": "10:16 - 1st"
         }
       },
       "competitions": [
         {
           "status": {
-            "clock": 0.0,
-            "displayClock": "0:00",
-            "period": 0,
+            "clock": 616.0,
+            "displayClock": "10:16",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Mon, December 28th at 8:15 PM EST",
-              "shortDetail": "12/28 - 8:15 PM EST"
+              "description": "In Progress",
+              "detail": "10:16 - 1st Quarter",
+              "shortDetail": "10:16 - 1st"
             },
             "isTBDFlex": false
           },
@@ -308,6 +334,18 @@
           "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873141",
           "text": "Box Score",
           "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873141",
+          "text": "Highlights",
+          "shortText": "Highlights",
           "isExternal": false,
           "isPremium": false
         },
@@ -2612,5 +2650,5 @@
     }
   ],
   "isPreviousWeek": false,
-  "lastUpdated": "2026-12-28T15:32:13.590044Z"
+  "lastUpdated": "2026-12-29T01:28:09.147166Z"
 }
